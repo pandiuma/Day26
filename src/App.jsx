@@ -9,7 +9,7 @@ import Products from "./routes/ssg/Products";
 import ProductDetail from "./routes/ssg/ProductDetail";
 import CompareSSG from "./routes/ssg/CompareSSG";
 import Revalidate from "./routes/ssg/Revalidate";
-import ErrorPage from "./routes/Error";
+import Error from "./routes/Error";
 
 
 
